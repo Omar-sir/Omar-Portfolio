@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <title>WAW</title>
+  <link href="https://googleapis.com" rel="stylesheet">
+  <style>
+    body {
+      font-family: 'Cairo', sans-serif;
+      background-color: rgba(244, 247, 250, 1);
+      color: rgba(30, 41, 59, 1);
+      margin: 0;
+      padding: 0;
+    }
+
+    nav {
+      background-color: rgba(255, 255, 255, 1);
+      padding: 20px 40px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+    }
+
+    nav {
+      text-decoration: none;
+      color: rgba(30, 41, 59, 1);
+      margin: 0 15px;
+      font-weight: 700;
+      cursor: pointer;
+    }
+
+    nav:hover {
+      color: rgba(2, 132, 199, 1);
+    }
+
+    .top-banner {
+      background-size: cover;
+      background-position: center;
+      height: 380px;
+      width: 100%;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+    }
+
+    .banner-box {
+      background-color: rgba(15, 23, 42, 0.78);
+      padding: 35px 50px;
+      border-radius: 15px;
+      border: 2px solid rgba(56, 189, 248, 1);
+      box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
+    }
+
+    h1 {
+      color: rgba(255, 255, 255, 1);
+      margin: 0 0 10px 0;
+      font-size: 36px;
+    }
+
+    h2 {
+      text-align: center;
+      color: rgba(15, 23, 42, 1);
+      margin: 0 0 30px 0;
+      font-size: 30px;
+    }
+
+    h3 {
+      color: rgba(2, 132, 199, 1);
+      margin: 0 0 10px 0;
+      font-size: 22px;
+    }
+
+    h4 {
+      color: rgba(56, 189, 248, 1);
+      margin: 0 0 5px 0;
+      font-size: 18px;
+    }
+
+    h5 {
+      color: rgba(100, 116, 139, 1);
+      margin: 10px 0;
+      font-size: 15px;
+    }
+
+    h6 {
+      color: rgba(148, 163, 184, 1);
+      margin: 5px 0 0 0;
+      font-size: 13px;
+    }
+
+    p {
+      line-height: 1.7;
+      margin: 0 0 15px 0;
+      color: rgba(71, 85, 105, 1);
+    }
+
+    .banner-box p {
+      color: rgba(226, 232, 240, 1);
+    }
+
+    section {
+      padding: 50px 40px;
+      margin: 20px auto;
+    }
+
+    .grid-container {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 25px;
+    }
+
+    .card {
+      background-color: rgba(255, 255, 255, 1);
+      padding: 25px;
+      border: 2px solid rgba(226, 232, 240, 1);
+      border-radius: 12px;
+      box-shadow: 0 6px 15px rgba(0, 0, 0, 0.06);
+      text-align: center;
+      cursor: pointer;
+    }
+
+    .card:hover {
+      transform: translateY(-8px);
+      border: 2px solid rgba(2, 132, 199, 1);
+      box-shadow: 0 12px 24px rgba(2, 132, 199, 0.15);
+    }
+
+    .box {
+      background-color: rgba(255, 255, 255, 1);
+      padding: 25px;
+      width: 280px;
+      border: 2px solid rgba(203, 213, 225, 1);
+      border-radius: 10px;
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+      text-align: center;
+      cursor: pointer;
+    }
+
+    .box:hover {
+      transform: scale(1.04);
+      background-color: rgba(240, 249, 255, 1);
+    }
+  </style>
+</head>
+<body>
+
+  <nav>
+    <h3>ملف أعمالي</h3>
+    <div>
+      <a href="#projects">المشاريع</a>
+      <a href="#skills">المهارات</a>
+      <a href="#achievements">الإنجازات</a>
+    </div>
+  </nav>
+
+  <div class="top-banner">
+    <div class="banner-box">
+      <h1>مرحباً بكم في صفحتي</h1>
+      <h2>OMAR MUQRESH</h2>
+    </div>
+  </div>
+
+  <section id="projects">
+    <h2>أبرز مشاريعي</h2>
+    <div class="grid-container">
+      <div class="card">
+        <h3>موقع متجر إلكتروني</h3>
+        <h5>تصميم وتطوير واجهات</h5>
+        <p>متجر متكامل لعرض المنتجات بتصميم جذاب وسهل التصفح.</p>
+        <h6>تقنيات: HTML & CSS</h6>
+      </div>
+
+      <div class="card">
+        <h3>منصة تعليمية</h3>
+        <h5>تجربة مستخدم حديثة</h5>
+        <p>منصة لعرض الدورات التدريبية وتنظيم الدروس للطلاب.</p>
+        <h6>تقنيات: Grid & Flex</h6>
+      </div>
+
+      <div class="card">
+        <h3>مدونة تقنية</h3>
+        <h5>تصميم نظيف وسريع</h5>
+        <p>مدونة لنشر المقالات البرمجية بألوان مريحة للقراءة.</p>
+        <h6>تقنيات: Web Design</h6>
+      </div>
+    </div>
+  </section>
+
+  <section id="skills">
+    <h2>مهاراتي وخدماتي</h2>
+    <div class="flex-around">
+      <div class="box">
+        <h3>تصميم المواقع</h3>
+        <p>بناء صفحات ويب متناسقة الألوان ومرتبة العناصر.</p>
+      </div>
+
+      <div class="box">
+        <h3>تنسيق الواجهات</h3>
+        <p>استخدام أحدث خصائص CSS لإضافة لمسات تفاعلية.</p>
+      </div>
+
+      <div class="box">
+        <h3>سرعة الأداء</h3>
+        <p>كتابة كود نظيف وخفيف يعمل بكفاءة على المتصفحات.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="achievements">
+    <h2>خبراتي وإنجازاتي</h2>
+    <div class="grid-container">
+      <div class="card">
+        <h3>+15 مشروعاً مكتملاً</h3>
+        <h5>تطوير مواقع متكاملة</h5>
+        <p>تنفيذ وتسليم مشاريع متنوعة بجودة عالية وتصميم متناسق.</p>
+        <h6>خبرة عملية</h6>
+      </div>
+
+      <div class="card">
+        <h3>شهادات معتمدة</h3>
+        <h5>تصميم وتطوير الويب</h5>
+        <p>اجتياز دورات متقدمة في بناء الواجهات وتنسيق الصفحات.</p>
+        <h6>تطوير مستمر</h6>
+      </div>
+
+      <div class="card">
+        <h3>تصميم واجهات عصرية</h3>
+        <h5>اهتمام بأدق التفاصيل</h5>
+        <p>التركيز على راحة عين المستخدم وسهولة التنقل بين الأقسام.</p>
+        <h6>إبداع بصري</h6>
+      </div>
+    </div>
+  </section>
+</body>
+</html>
